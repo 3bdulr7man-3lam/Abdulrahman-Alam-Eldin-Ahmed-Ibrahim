@@ -22,8 +22,8 @@ I enjoy exploring programming languages, understanding game mechanics, and devel
 **Development Tools**
 - Visual Studio Code
 - Visual Studio Community
-- Git
-- GitHub
+- Git & GitHub
+- Unity
 
 ## 🌱 Currently Learning
 
